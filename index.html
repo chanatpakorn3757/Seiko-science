@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="th" data-theme="abyssal">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SEIKO // SCIENCE — Interactive Science Hub</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23040811'/%3E%3Ccircle cx='50' cy='50' r='11' fill='%2338bdf8'/%3E%3Cellipse cx='50' cy='50' rx='38' ry='15' fill='none' stroke='%2338bdf8' stroke-width='5' transform='rotate(30 50 50)'/%3E%3Cellipse cx='50' cy='50' rx='38' ry='15' fill='none' stroke='%2338bdf8' stroke-width='5' transform='rotate(150 50 50)'/%3E%3Cellipse cx='50' cy='50' rx='38' ry='15' fill='none' stroke='%2338bdf8' stroke-width='5' transform='rotate(90 50 50)'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+
+  <header class="hub-header">
+    <div class="brand">
+      <h1>SEIKO // SCIENCE</h1>
+      <span class="brand-tag">PORTAL</span>
+    </div>
+    <button class="btn" id="themeBtn">
+      <span class="theme-swatch"></span>
+      <span id="themeLabel">ABYSSAL</span>
+    </button>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-kicker">INTERACTIVE LABORATORY NETWORK</div>
+      <h2>ศูนย์รวมห้องทดลองวิทยาศาสตร์เสมือนจริง</h2>
+      <p>เลือกสาขาวิชาและหัวข้อที่ต้องการศึกษา ทดลองจำลองโครงสร้างอะตอม พันธะเคมี และปรากฏการณ์ทางวิทยาศาสตร์แบบโต้ตอบได้ทันที</p>
+    </section>
+
+    <!-- แถบเลือกสาขาวิชา -->
+    <div class="subject-tabs">
+      <button class="sub-tab active" data-filter="all">ทั้งหมด (ALL)</button>
+      <button class="sub-tab" data-filter="chemistry">CHEMISTRY (เคมี)</button>
+      <button class="sub-tab" data-filter="physics">PHYSICS (ฟิสิกส์)</button>
+      <button class="sub-tab" data-filter="biology">BIOLOGY (ชีววิทยา)</button>
+    </div>
+
+    <!-- ==========================================
+         หมวด 1: CHEMISTRY (มีหลายหัวข้อ)
+         ========================================== -->
+    <section class="discipline-section" data-discipline="chemistry">
+      <div class="section-header">
+        <h3>01 // CHEMISTRY (เคมี)</h3>
+        <span class="section-count">4 TOPICS</span>
+      </div>
+
+      <div class="topics-grid">
+        <!-- หัวข้อที่ 1: Periodic Table (เปิดใช้งานจริง) -->
+        <a class="topic-card live" href="https://chanatpakorn3757.github.io/Periodic-table-of-elemental-/">
+          <div>
+            <div class="card-top">
+              <div class="topic-icon">PTOE</div>
+              <span class="status-pill live">● ONLINE</span>
+            </div>
+            <div class="card-body" style="margin-top:12px;">
+              <h4>Periodic Table of Elemental</h4>
+              <p>ตารางธาตุ 118 ตัว แบบจำลองอะตอม Bohr &amp; spdf, โต๊ะผสมสารประกอบ และห้องทดลองพันธะโคเวเลนต์พร้อมวิเคราะห์รูปร่าง VSEPR</p>
+              <div class="card-tags">
+                <span class="mini-tag">118 Elements</span>
+                <span class="mini-tag">Sandbox</span>
+                <span class="mini-tag">VSEPR Bond Lab</span>
+              </div>
+            </div>
+          </div>
+          <div class="card-footer">
+            <span>เปิดห้องทดลอง</span>
+            <span>LAUNCH →</span>
+          </div>
+        </a>
+
+        <!-- หัวข้อที่ 2: Chemical Reactions & Balancing -->
+        <div class="topic-card upcoming">
+          <div>
+            <div class="card-top">
+              <div class="topic-icon">RxN</div>
+              <span class="status-pill">COMING SOON</span>
+            </div>
+            <div class="card-body" style="margin-top:12px;">
+              <h4>Chemical Equations &amp; Stoichiometry</h4>
+              <p>ฝึกดุลสมการเคมีอัตโนมัติ คำนวณปริมาณสารสัมพันธ์ มวลโมเลกุล และสารกำหนดปริมาณ</p>
+              <div class="card-tags">
+                <span class="mini-tag">Balancing</span>
+                <span class="mini-tag">Mole Ratio</span>
+              </div>
+            </div>
+          </div>
+          <div class="card-footer">
+            <span>กำลังพัฒนาโมดูล</span>
+            <span>IN QUEUE</span>
+          </div>
+        </div>
+
+        <!-- หัวข้อที่ 3: Acid-Base & pH Lab -->
+        <div class="topic-card upcoming">
+          <div>
+            <div class="card-top">
+              <div class="topic-icon">pH</div>
+              <span class="status-pill">COMING SOON</span>
+            </div>
+            <div class="card-body" style="margin-top:12px;">
+              <h4>Acid-Base &amp; Titration Lab</h4>
+              <p>จำลองการไทเทรตกรด-เบส กราฟเปลี่ยนค่า pH และสีของอินดิเคเตอร์แต่ละชนิดแบบเรียลไทม์</p>
+              <div class="card-tags">
+                <span class="mini-tag">Titration</span>
+                <span class="mini-tag">Indicators</span>
+              </div>
+            </div>
+          </div>
+          <div class="card-footer">
+            <span>กำลังพัฒนาโมดูล</span>
+            <span>IN QUEUE</span>
+          </div>
+        </div>
+
+        <!-- หัวข้อที่ 4: Gas Laws Simulator -->
+        <div class="topic-card upcoming">
+          <div>
+            <div class="card-top">
+              <div class="topic-icon">PV=nRT</div>
+              <span class="status-pill">COMING SOON</span>
+            </div>
+            <div class="card-body" style="margin-top:12px;">
+              <h4>Ideal Gas Laws Simulator</h4>
+              <p>จำลองการเคลื่อนที่ของอนุภาคก๊าซ ความดัน ปริมาตร และอุณหภูมิ ตามกฎของบอยล์และชาร์ล</p>
+              <div class="card-tags">
+                <span class="mini-tag">Thermodynamics</span>
+                <span class="mini-tag">Particles</span>
+              </div>
+            </div>
+          </div>
+          <div class="card-footer">
+            <span>กำลังพัฒนาโมดูล</span>
+            <span>IN QUEUE</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         หมวด 2: PHYSICS (พื้นที่สำหรับพี่ชายเพิ่มในอนาคต)
+         ========================================== -->
+    <section class="discipline-section" data-discipline="physics">
+      <div class="section-header">
+        <h3>02 // PHYSICS (ฟิสิกส์)</h3>
+        <span class="section-count">2 TOPICS</span>
+      </div>
+
+      <div class="topics-grid">
+        <div class="topic-card upcoming">
+          <div>
+            <div class="card-top">
+              <div class="topic-icon">F=ma</div>
+              <span class="status-pill">COMING SOON</span>
+            </div>
+            <div class="card-body" style="margin-top:12px;">
+              <h4>Mechanics &amp; Projectile Lab</h4>
+              <p>จำลองการเคลื่อนที่แบบโปรเจกไทล์ แรงโน้มถ่วง และกฎการเคลื่อนที่ของนิวตัน</p>
+            </div>
+          </div>
+          <div class="card-footer">
+            <span>รอการเชื่อมต่อโปรเจกต์</span>
+            <span>SLOT READY</span>
+          </div>
+        </div>
+
+        <div class="topic-card upcoming">
+          <div>
+            <div class="card-top">
+              <div class="topic-icon">V=IR</div>
+              <span class="status-pill">COMING SOON</span>
+            </div>
+            <div class="card-body" style="margin-top:12px;">
+              <h4>Electric Circuit Sandbox</h4>
+              <p>ต่อวงจรไฟฟ้าอนุกรมและขนาน วัดค่ากระแสไฟฟ้าและความต่างศักย์เสมือนจริง</p>
+            </div>
+          </div>
+          <div class="card-footer">
+            <span>รอการเชื่อมต่อโปรเจกต์</span>
+            <span>SLOT READY</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         หมวด 3: BIOLOGY (พื้นที่สำหรับเพิ่มในอนาคต)
+         ========================================== -->
+    <section class="discipline-section" data-discipline="biology">
+      <div class="section-header">
+        <h3>03 // BIOLOGY (ชีววิทยา)</h3>
+        <span class="section-count">1 TOPIC</span>
+      </div>
+
+      <div class="topics-grid">
+        <div class="topic-card upcoming">
+          <div>
+            <div class="card-top">
+              <div class="topic-icon">DNA</div>
+              <span class="status-pill">COMING SOON</span>
+            </div>
+            <div class="card-body" style="margin-top:12px;">
+              <h4>Cell Structure &amp; Genetics</h4>
+              <p>สำรวจออร์แกเนลล์ภายในเซลล์พืช-เซลล์สัตว์ และการถอดรหัสพันธุกรรม DNA / RNA</p>
+            </div>
+          </div>
+          <div class="card-footer">
+            <span>รอการเชื่อมต่อโปรเจกต์</span>
+            <span>SLOT READY</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    SEIKO // SCIENCE NETWORK — BUILT FOR INTERACTIVE LEARNING
+  </footer>
+
+  <script src="app.js?v=1"></script>
+</body>
+</html>
