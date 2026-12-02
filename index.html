@@ -5,12 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>SEIKO // SCIENCE — Interactive Science Hub</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23040811'/%3E%3Ccircle cx='50' cy='50' r='11' fill='%2338bdf8'/%3E%3Cellipse cx='50' cy='50' rx='38' ry='15' fill='none' stroke='%2338bdf8' stroke-width='5' transform='rotate(30 50 50)'/%3E%3Cellipse cx='50' cy='50' rx='38' ry='15' fill='none' stroke='%2338bdf8' stroke-width='5' transform='rotate(150 50 50)'/%3E%3Cellipse cx='50' cy='50' rx='38' ry='15' fill='none' stroke='%2338bdf8' stroke-width='5' transform='rotate(90 50 50)'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 
   <header class="hub-header">
-    <div class="brand">
+    <div class="brand" style="display:flex; align-items:center; gap:10px;">
+      <a class="btn" href="https://chanatpakorn3757.github.io/" title="กลับหน้าหลัก SEIKO">◀ SEIKO</a>
       <h1>SEIKO // SCIENCE</h1>
       <span class="brand-tag">PORTAL</span>
     </div>
@@ -22,9 +23,9 @@
 
   <main class="container">
     <section class="hero">
-      <div class="hero-kicker">INTERACTIVE LABORATORY NETWORK • 3 MODULES ONLINE</div>
+      <div class="hero-kicker">INTERACTIVE LABORATORY NETWORK • 5 MODULES ONLINE</div>
       <h2>ศูนย์รวมห้องทดลองวิทยาศาสตร์เสมือนจริง</h2>
-      <p>เลือกสาขาวิชาและหัวข้อที่ต้องการศึกษา ทดลองจำลองโครงสร้างอะตอม พันธะเคมี วงจรไฟฟ้า โครงสร้างเซลล์ และพันธุศาสตร์แบบโต้ตอบได้ทันที</p>
+      <p>เลือกสาขาวิชาและหัวข้อที่ต้องการศึกษา ทดลองจำลองโครงสร้างอะตอม พันธะเคมี การแยกสาร กฎของแก๊ส วงจรไฟฟ้า โครงสร้างเซลล์ และพันธุศาสตร์แบบโต้ตอบได้ทันที</p>
     </section>
 
     <!-- แถบเลือกสาขาวิชา -->
@@ -41,7 +42,7 @@
     <section class="discipline-section" data-discipline="chemistry">
       <div class="section-header">
         <h3>01 // CHEMISTRY (เคมี)</h3>
-        <span class="section-count">1 ONLINE • 3 UPCOMING</span>
+        <span class="section-count">3 ONLINE • 2 UPCOMING</span>
       </div>
 
       <div class="topics-grid">
@@ -68,7 +69,53 @@
           </div>
         </a>
 
-        <!-- หัวข้อที่ 2: Chemical Reactions & Balancing -->
+        <!-- หัวข้อที่ 2: Separation of Mixtures (ONLINE) -->
+        <a class="topic-card live" href="https://chanatpakorn3757.github.io/Separation-of-mixtures/">
+          <div>
+            <div class="card-top">
+              <div class="topic-icon">SEP</div>
+              <span class="status-pill live">● ONLINE</span>
+            </div>
+            <div class="card-body" style="margin-top:12px;">
+              <h4>Separation of Mixtures (การแยกสาร)</h4>
+              <p>จำลองการแยกสารระดับ IJSO ครบ 10 โมดูล ทั้งการกรอง การตกผลึก การกลั่น 3 รูปแบบ กรวยแยก สกัดน้ำมันเมล็ดพืช และโครมาโทกราฟีพร้อมคำนวณค่า Rf</p>
+              <div class="card-tags">
+                <span class="mini-tag">Distillation</span>
+                <span class="mini-tag">Chromatography Rf</span>
+                <span class="mini-tag">IJSO</span>
+              </div>
+            </div>
+          </div>
+          <div class="card-footer">
+            <span>เปิดห้องทดลอง</span>
+            <span>LAUNCH →</span>
+          </div>
+        </a>
+
+        <!-- หัวข้อที่ 3: Ideal Gas Laws & Mole Lab (ONLINE) -->
+        <a class="topic-card live" href="https://chanatpakorn3757.github.io/Ideal-gas-laws/">
+          <div>
+            <div class="card-top">
+              <div class="topic-icon">PV=nRT</div>
+              <span class="status-pill live">● ONLINE</span>
+            </div>
+            <div class="card-body" style="margin-top:12px;">
+              <h4>Ideal Gas Laws &amp; Mole Lab (เรื่องแก๊ส)</h4>
+              <p>จำลองกฎของบอยล์ ชาร์ล เกย์-ลูสแซก อาโวกาโดร PV=nRT การคำนวณโมลที่ STP และกฎความดันย่อยของดอลตันพร้อมกระบอกสูบอนุภาคเคลื่อนที่</p>
+              <div class="card-tags">
+                <span class="mini-tag">PV=nRT</span>
+                <span class="mini-tag">Mole &amp; STP</span>
+                <span class="mini-tag">Dalton's Law</span>
+              </div>
+            </div>
+          </div>
+          <div class="card-footer">
+            <span>เปิดห้องทดลอง</span>
+            <span>LAUNCH →</span>
+          </div>
+        </a>
+
+        <!-- หัวข้อที่ 4: Chemical Reactions & Balancing -->
         <div class="topic-card upcoming">
           <div>
             <div class="card-top">
@@ -90,7 +137,7 @@
           </div>
         </div>
 
-        <!-- หัวข้อที่ 3: Acid-Base & pH Lab -->
+        <!-- หัวข้อที่ 5: Acid-Base & pH Lab -->
         <div class="topic-card upcoming">
           <div>
             <div class="card-top">
@@ -103,28 +150,6 @@
               <div class="card-tags">
                 <span class="mini-tag">Titration</span>
                 <span class="mini-tag">Indicators</span>
-              </div>
-            </div>
-          </div>
-          <div class="card-footer">
-            <span>กำลังพัฒนาโมดูล</span>
-            <span>IN QUEUE</span>
-          </div>
-        </div>
-
-        <!-- หัวข้อที่ 4: Gas Laws Simulator -->
-        <div class="topic-card upcoming">
-          <div>
-            <div class="card-top">
-              <div class="topic-icon">PV=nRT</div>
-              <span class="status-pill">COMING SOON</span>
-            </div>
-            <div class="card-body" style="margin-top:12px;">
-              <h4>Ideal Gas Laws Simulator</h4>
-              <p>จำลองการเคลื่อนที่ของอนุภาคก๊าซ ความดัน ปริมาตร และอุณหภูมิ ตามกฎของบอยล์และชาร์ล</p>
-              <div class="card-tags">
-                <span class="mini-tag">Thermodynamics</span>
-                <span class="mini-tag">Particles</span>
               </div>
             </div>
           </div>
@@ -233,6 +258,6 @@
     SEIKO // SCIENCE NETWORK — BUILT FOR INTERACTIVE LEARNING
   </footer>
 
-  <script src="app.js?v=3"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>
